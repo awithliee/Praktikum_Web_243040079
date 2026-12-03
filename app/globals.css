@@ -1,0 +1,74 @@
+/* app/globals.css - tema FootballHub */
+@import "tailwindcss";
+
+/* Warna tema: hijau lapangan + biru gelap malam pertandingan */
+:root {
+  --hijau: #16a34a;
+  --hijau-muda: #dcfce7;
+  --malam: #020617;
+  --latar: #f1f5f9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--latar);
+  color: #0f172a;
+  font-family: "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
+  /* garis rumput lapangan yang sangat tipis */
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(22, 163, 74, 0.045) 0,
+    rgba(22, 163, 74, 0.045) 80px,
+    transparent 80px,
+    transparent 160px
+  );
+}
+
+/* Judul sedikit lebih rapat agar terasa seperti portal olahraga */
+h1,
+h2,
+h3 {
+  letter-spacing: -0.025em;
+}
+
+/* Angka skor dan klasemen sejajar rapi */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Teks yang diblok */
+::selection {
+  background-color: var(--hijau);
+  color: #ffffff;
+}
+
+/* Fokus keyboard yang jelas pada link dan tombol */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--hijau);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Scrollbar bertema hijau */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--malam);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--hijau);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #15803d;
+}
